@@ -1,0 +1,93 @@
+<div class="container-fluid">
+  <div class="main" style="background-image: url('../assets/Images/post_plus.svg')">
+    <div class="row mainrow">
+      <div class="col-12 col-md-6 cardM">
+        <div class="card card-5">
+          <div class="dotimg_container">
+            <img src="../assets/Images/horidot.svg" class="dotimg" alt="" />
+            <div>
+              <img class="dotimg2" src="../assets/Images/verdot.svg" alt="" />
+            </div>
+          </div>
+          <div class="subcard">
+            <p>Become a <b> PoSP</b> and <br />let’s work together !!</p>
+
+            <div class="plant_container_img">
+              <a href="https://play.google.com/store/apps/details?id=com.posp.policyplanner&pli=1">
+                <button class="btn btn-primary">Join us now</button> </a> <img src="../assets/Images/PlantImage.svg"
+                class="plantImage" alt="" />
+
+            </div>
+            <div class="plant_container">
+              <!-- <img src="../assets/Images/Plant.svg" alt="" /> -->
+                <div>
+                  <img src="../../assets/mobile dots2.svg" style="margin-left: -8rem" alt="" />
+  
+                </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-3">
+        <div class="col-12 img_container">
+          <img src="../assets/Images/clap.svg" class="clapimg" alt="" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row Crow">
+    <div class="col-12 col-md-4 cards" (click)="togglePopup()">
+      <img src="../assets/Images/irdai.svg" alt="" />
+      <p id="pcard">
+        Certified & Licensed by <br />
+        <b>IRDAI (Reg.No.747) </b> <br />
+        Indian Insurance Regulator
+      </p>
+    </div>
+    <div class="popup" *ngIf="isPopupOpen" (click)="togglePopup()">
+      <img src="../assets/Images/certificate.png" alt="IRDA Certificate" class="popup-image">
+    </div>
+
+    <div class="col-12 col-md-4 cards">
+      <img src="../assets/Images/guard.svg" alt="" />
+      <p id="pcard">
+        Trusted by<br />
+        <b>2.5 Millions Visitors</b> <br />
+        for Insurance
+      </p>
+    </div>
+    <div class="col-12 col-md-4 cards">
+      <img src="../assets/Images/google.svg" alt="" />
+      <p id="pcard">
+        Rated highly<br />
+        <b>98% rating</b> <br />
+        by Our Customers
+      </p>
+    </div>
+  </div>
+  <div class="last">
+    <!-- <img class="topdotImage" src="../assets/Images/boxImageTop.svg" alt="no image" /> -->
+    <div class="row">
+      <div class="col-12 col-md-6">
+        <img class="groupImage" src="../assets/Images/group.svg" alt="" />
+        <!-- <img class="bottomDot col-md-3" src="../assets/Images/dotSquare.svg" alt="" /> -->
+      </div>
+      <div class="col-12 col-md-6 para">
+        <div>
+          <p id="lastp">Need insurance but not sure which one is right for you?</p>
+          <p class="needAssurance col-md-10">
+            Let us help! Reach out to our team, and we'll answer all your
+            questions. Our dedicated experts will give you their undivided
+            attention and guide you every step of the way.
+          </p>
+          <div class="white col-md-7">
+            <h5>Give us a call at </h5>
+            <h5> <img src="../assets/call.svg" alt=""> 18001200771 / 7798612243</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

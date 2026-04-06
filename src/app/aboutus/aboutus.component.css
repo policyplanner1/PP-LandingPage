@@ -1,0 +1,168 @@
+.mb-4 {
+    height: max-content;
+}
+
+.mainHeading {
+    font-size: 36px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: -2rem;
+}
+
+.mainHeading span {
+    font-weight: 700;
+    color: #F37435;
+}
+
+.card-img-top {
+    border-radius: 50%;
+    white-space: nowrap;
+    height: 50px;
+    float: left;
+}
+
+.Review_img {
+    position: absolute;
+    right: 1rem;
+    width: 83px;
+    height: 45px;
+}
+
+.Review_cards {
+    padding: 0 2vw 2vw 2vw !important;
+    margin-bottom: 2rem;
+
+    box-shadow: #f3743578 0px 7px 29px 0px;
+
+}
+
+.card-title {
+    font-size: 14px;
+    font-weight: 700;
+    width: max-content;
+}
+
+.cards-titles {
+    white-space: nowrap;
+    padding-left: 0.8rem;
+}
+
+.card-text {
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 1rem;
+}
+
+.container {
+    max-width: 100%;
+}
+
+.datacontainer {
+    display: flex;
+    align-items: flex-end;
+    margin-top: 2rem;
+    width: fit-content;
+}
+
+.cards-titles>h5+p {
+    padding: 0;
+}
+
+.card {
+    padding: 2vw;
+    border-radius: 18px;
+    border: 1px solid #F37435;
+}
+
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease;
+    will-change: transform;
+}
+
+.slider .col-lg-3 {
+    min-width: 100%;
+    flex-shrink: 0;
+}
+
+.slide-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    right: 0;
+}
+
+.next-btn {
+    display: none;
+}
+.mobile-class{
+    position: relative;
+}
+
+@media (min-width: 768px) {
+    .slider .col-lg-3 {
+        min-width: 25%;
+    }
+    .mainHeading {
+        margin-top: 1rem;
+    }
+    
+
+    .slide-btn {
+        display: none;
+    }
+
+    .next-btn {
+        display: block;
+    }
+}
+
+.next-btn {
+    display: none;
+    border: none;
+    background: transparent;
+    position: absolute;
+
+}
+
+.nextButton-Image {
+    float: right;
+}
+
+@media (max-width: 767px) {
+    .next-btn {
+        display: block;
+    }
+    .mainHeading {
+        margin-top: 1rem;
+    }
+    
+}
+
+@media (min-width: 768px) {
+    .next-btn {
+        display: none;
+    }
+    .mainHeading {
+        margin-top: 1rem;
+    }
+    
+}

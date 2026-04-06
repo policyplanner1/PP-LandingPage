@@ -1,0 +1,66 @@
+.legal-page {
+  padding: 80px 0 60px;
+  background: #ffffff; // plain white, like screenshot
+}
+
+/* sirf max-width + side padding, no box, no shadow */
+.legal-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+}
+
+/* heading same style as screenshot: orange, left aligned */
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #f15a29; // warm orange (screenshot style)
+  font-weight: 700;
+}
+
+/* section headings */
+h2 {
+  margin-top: 32px;
+  margin-bottom: 12px;
+  font-size: 20px;
+  color: #111827;
+  font-weight: 600;
+}
+
+/* paragraph text */
+p {
+  margin-bottom: 12px;
+  color: #333;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+/* first paragraph slightly stronger */
+.legal-intro {
+  font-weight: 500;
+  color: #111827;
+}
+
+/* blue highlight block (BY USING THE SOLUTION...) */
+.legal-highlight {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 4px;
+  background: #fff5e6;            // very light warm bg
+  border-left: 3px solid #f15a29; // thin orange bar on left
+  color: #5b1b00;
+  font-size: 14px;
+}
+
+/* lists */
+ul {
+  padding-left: 1.3rem;
+  margin-bottom: 12px;
+
+  li {
+    margin-bottom: 6px;
+    color: #333;
+    line-height: 1.6;
+    font-size: 16px;
+  }
+}

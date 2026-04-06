@@ -1,0 +1,429 @@
+<div class="Top_heading_container">
+  <img src="../../assets/Rectangle.svg" alt="" class="image_to_not dotes_rectangel" />
+  <div>
+    <p>Discover the Best Type of <span>Insurance</span> for You</p>
+    <img src="../../assets/Arrow .svg" alt="" width="6rem" />
+  </div>
+  <img src="../../assets/Squre.svg" alt="" class="image_to_not rightDotimage" />
+</div>
+
+<div class="container Fist_container">
+  <div class="row">
+    <!-- one main -->
+    <div class="col-12 col-md-4">
+      <div class="Img_container">
+        <img class="Three_img" src="../../assets/umbrella.svg" alt="" />
+      </div>
+      <div class="card_show pb-5">
+        <p class="card_heading">Individual Insurance</p>
+        <div class="container">
+          <div class="row row_container1">
+            <div class="col-4">
+              <!-- <a href="https://www.policyplanner.com/Motor_Insurance/car-insurance.php"> -->
+              <a href="https://policyplanner.com/HEPH/v2/login.php?insurance=car">
+                <div class="icons_container">
+                  <img src="../../assets/Framecar.svg" alt="" />
+                  <a href=""></a>
+                  <p class="type_insurance">Car</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <!-- <a href="https://www.policyplanner.com/Motor_Insurance/bike-insurance.php"> -->
+              <a href="https://policyplanner.com/HEPH/v2/login.php?insurance=bike">
+                <div class="icons_container">
+                  <img src="../../assets/Frameschooty.svg" alt="" />
+                  <p class="type_insurance">Bike</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://policyplanner.com/health-insurance.php">
+                <div class="icons_container">
+                  <div style="height: 43px;">
+                    <img src="../../assets/Groupheart.svg" alt="" />
+                  </div>
+                  <p class="type_insurance">Health</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
+          <div class="row row_container2">
+
+            <div class="col-4">
+              <a href="https://policyplanner.com/super-top-up">
+                <div class="icons_container">
+                  <img src="../../assets/super_topup.svg" alt="" />
+                  <p class="type_insurance">Super</p>
+                  <p class="type_insurance">top-up</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-4">
+              <a href="https://policyplanner.com/super-top-up/personal-accident">
+                <div class="icons_container">
+                  <img src="../../assets/pa.png" alt="" />
+                  <p class="type_insurance">Personal</p>
+                  <p class="type_insurance">Accident</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-4" *ngIf="showMore1">
+              <a href="https://policyplanner.com/super-top-up/hospicash">
+                <div class="icons_container">
+                  <img style="width:42px;height:42px" src="../../assets/hospicash.svg" alt="" />
+                  <p class="type_insurance">Hospicash</p>
+                  <!-- <p class="type_insurance">Insurance</p> -->
+                </div>
+              </a>
+            </div>
+
+            <!-- View More -->
+            <div class="col-4" (click)="toggleShowMore(1)" *ngIf="!showMore1">
+              <div class="icons_container View_More">
+                <img src="../../assets/plus_icon.svg" alt="" />
+                <p class="type_insurance">View More</p>
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="row row_container3" *ngIf="showMore1">
+
+            <!-- Travel Insurance -->
+            <div class="col-4">
+              <a href="https://policyplanner.com/travel-insurance">
+                <div class="icons_container">
+                  <img src="../../assets/Aroplane.svg" alt="" />
+                  <p class="type_insurance">Travel</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+
+
+            <!-- Show Less -->
+            <div class="col-4" (click)="toggleShowMore(1)">
+              <div class="icons_container margin_bar">
+                <img src="../../assets/minuse.svg" alt="" />
+                <p class="type_insurance">Show less</p>
+              </div>
+            </div>
+
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+    <!-- two main -->
+    <div class="col-12 col-md-4">
+      <div class="Img_container">
+        <img class="Three_img" src="../../assets/team.svg" alt="" />
+      </div>
+      <div class="card_show pb-5">
+        <p class="card_heading">Group/ Employee Insurance</p>
+        <div class="container">
+          <div class="row row_container1 Business_container padding_bar">
+            <div class="col-4">
+              <a href="https://policyplanner.com/super-top-up/gmc">
+                <div class="icons_container">
+                  <img src="../../assets/Group_health.svg" alt="" />
+                  <p>Group</p>
+                  <p>Mediclaim</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://policyplanner.com/super-top-up/gpa">
+                <div class="icons_container">
+                  <img src="../../assets/group accident icon.svg" alt="" />
+                  <p>Group</p>
+                  <p>Personal</p>
+                  <p>Accident</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/GroupTerm">
+                <div class="icons_container">
+                  <img src="../../assets/group term.svg" alt="" />
+                  <p>Group</p>
+                  <p>Term</p>
+                  <p>Life</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="row row_container2 Business_container padding_bar">
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/GroupCredit">
+                <div class="icons_container margin_bar">
+                  <img src="../../assets/Group_credit.svg" alt="" />
+                  <p>Group</p>
+                  <p>Credit</p>
+                  <p>Life</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/WorkmenCompensation">
+                <div class="icons_container">
+                  <img src="../../assets/Icon workmen compensation.svg" alt="" />
+                  <p>Workmen</p>
+                  <p>Compensation</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-4" *ngIf="showMore2">
+              <a href="https://www.policyplanner.com/SME/#/GroupGratuity">
+                <div class="icons_container View_More">
+                  <img src="../../assets/Group_gratuity.svg" alt="" />
+                  <p>Group</p>
+                  <p>Gratuity</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-4" (click)="toggleShowMore(2)" *ngIf="!showMore2">
+              <div class="icons_container View_More">
+                <img src="../../assets/plus_icon.svg" alt="" />
+                <p class="type_insurance">View More</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row_container9" *ngIf="showMore2">
+            <div class="col-4" (click)="toggleShowMore(2)">
+              <div class="icons_container">
+                <img src="../../assets/minuse.svg" alt="" />
+
+                <p class="type_insurance">Show less</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- three main -->
+
+    <div class="col-12 col-md-4">
+      <div class="Img_container">
+        <img class="Three_img" src="../../assets/setting.svg" alt="" />
+      </div>
+      <div class="card_show pb-5">
+        <p class="card_heading">Business Insurance</p>
+        <div class="container">
+          <div class="row row_container1 Business_container">
+
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/FireBurglary">
+                <div class="icons_container View_More">
+                  <img src="../../assets/FireImg.svg" alt="" />
+
+                  <p>Fire &</p>
+                  <p>Burglary</p>
+                  <p>Insurance</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/ShopInsurance">
+                <div class="icons_container">
+                  <img src="../../assets/shopowner.svg" alt="" />
+
+                  <p>Shop</p>
+                  <p>Owner</p>
+                  <p>Insurance</p>
+                </div>
+              </a>
+            </div>
+            <!-- <div class="col-4">
+              <div class="icons_container">
+                <img src="../../assets/dollerimg.svg" alt="" />
+                <p class="type_insurance">Product</p>
+                <p class="type_insurance">Liability</p>
+                <p class="type_insurance">Insurance</p>
+              </div>
+            </div> -->
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/MotorFleetInsurance">
+                <div class="icons_container margin_bar">
+                  <img src="../../assets/Three_car.svg" alt="" />
+
+                  <p>Motor</p>
+                  <p>Fleet</p>
+                  <p>Insurance</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
+          <div class="row row_container2 Business_container">
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/SingleTransitInsurance">
+                <div class="icons_container margin_bar">
+                  <img src="../../assets/Singletransit.svg" alt="" />
+                  <p>Marine</p>
+                  <p>Single</p>
+                  <p>Transit</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/MarineOpenInsurance">
+                <div class="icons_container">
+                  <img src="../../assets/MarineOpen.svg" alt="" />
+                  <p>Marine</p>
+                  <p>Open</p>
+                  <p>Policy</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4" *ngIf="showMore3">
+              <a href="https://www.policyplanner.com/SME/#/SalesTurnOverInsurance">
+                <div class="icons_container">
+                  <img src="../../assets/SalesTurnover.svg" alt="" />
+                  <p>Marine Sales</p>
+                  <p>Turnover</p>
+                  <p>Policy</p>
+                </div>
+              </a>
+            </div>
+
+
+            <div class="col-4" (click)="toggleShowMore(3)" *ngIf="!showMore3">
+              <div class="icons_container View_More">
+                <img src="../../assets/plus_icon.svg" alt="" />
+                <p class="type_insurance">View More</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="row row_container9" *ngIf="showMore3">
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/DirectorsInsurance">
+                <div class="icons_container">
+                  <img src="../../assets/DirectorsImg.svg" alt="" />
+                  <p class="type_insurance">Directors</p>
+                  <p class="type_insurance">& Officers</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+            <!-- <div class="col-4">
+              <div class="icons_container">
+                <img src="../../assets/cyberimg.svg" alt="" />
+                <p class="type_insurance">Cyber</p>
+                <p class="type_insurance">Insurance</p>
+              </div>
+            </div> -->
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/GeneralLiability">
+                <div class="icons_container">
+                  <img src="../../assets/purseimg.svg" alt="" />
+                  <p class="type_insurance">General</p>
+                  <p class="type_insurance">Liability</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/ProductLiability">
+                <div class="icons_container">
+                  <img src="../../assets/dollerimg.svg" alt="" />
+                  <p class="type_insurance">Product</p>
+                  <p class="type_insurance">Liability</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+
+
+          </div>
+
+
+          <div class="row row_container9" *ngIf="showMore3">
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/ProffessionalDoctors">
+                <div class="icons_container margin_bar">
+                  <img src="../../assets/Doctors.svg" alt="" />
+                  <p>Professional</p>
+                  <p>Indemnity for</p>
+                  <p>Doctors</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/ProffessionalCompanies">
+                <div class="icons_container">
+                  <img src="../../assets/IndemnityofCompanies.svg" alt="" />
+                  <p>Professional</p>
+                  <p>Indemnity for</p>
+                  <p>Companies</p>
+                </div>
+              </a>
+            </div>
+
+
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/cyber-insurance.php">
+                <div class="icons_container">
+                  <img src="../../assets/cyberimg.svg" alt="" />
+                  <p class="type_insurance">Cyber</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+
+          <div class="row row_container9" *ngIf="showMore3">
+
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/OfficePolicy">
+                <div class="icons_container">
+                  <img src="../../assets/Icon office package.svg" alt="" />
+                  <p>Office</p>
+                  <p>Package</p>
+                  <p>Policy</p>
+
+                </div>
+              </a>
+            </div>
+
+            <div class="col-4">
+              <a href="https://www.policyplanner.com/SME/#/CrimeInsurance">
+                <div class="icons_container">
+                  <img src="../../assets/crimeImg.svg" alt="" />
+                  <p class="type_insurance">Crime</p>
+                  <p class="type_insurance">Insurance</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-4" (click)="toggleShowMore(3)">
+              <div class="icons_container">
+                <img src="../../assets/minuse.svg" alt="" />
+
+                <p class="type_insurance">Show less</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="vertical-bar"></div>

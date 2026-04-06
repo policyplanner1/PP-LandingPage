@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People Talking About us</title>
+</head>
+
+<body>
+  <header class="mainHeading">
+    People are <span>talking</span> about us !!
+  </header>
+  <div class="container mt-5">
+    <div class="row" [ngClass]="{'slider-row': true, 'mobile-class': isMobile}">
+      <div class="col-lg-3 col-sm-6 mb-4" *ngIf="isMobile ? currentSlide == 0 : true">
+        <div class="card h-100 Review_cards " #myDivFist >
+          <img src="../assets/HealthImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/prachi.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Prachi Malviya</h5>
+              <p class="card-text">Manager</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I am thankful for Policy Planner's amazing help in getting the
+            right life insurance for my family. They really listened to what
+            we needed and made everything simple to understand. Now, we feel
+            secure knowing our loved ones are protected. I highly recommend
+            Policy Planner for their friendly and caring service.
+          </p>
+        </div>
+
+        <div class="card h-100 Review_cards">
+          <img src="../assets/CARImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/Ankita.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Ankita Jain</h5>
+              <p class="card-text">Entrepreneur</p>
+            </div>
+          </div>
+          <p class="card-text">
+            My experience with Policy Planner for my construction insurance
+            was excellent. They were knowledgeable and dedicated, making
+            everything easy to understand. They customized a policy that
+            covered all risks of my project at a fair price. I highly
+            recommend them for their outstanding service.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6 mb-4" *ngIf="isMobile ? currentSlide == 1 : true">
+        <div class="card h-100 Review_cards" #myDisSecond>
+          <img src="../assets/TermImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/Aboli.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Aboli Deo</h5>
+              <p class="card-text">Advocate</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I appreciate Policy Planner's help in getting a term insurance
+            policy. From the start, they were professional and clear,
+            explaining everything well. They took the time to understand my
+            needs and made sure the policy was right for me. Their support and
+            advice made me feel confident in my decision. Thanks to Policy
+            Planner, I know my family's future is protected. I totally
+            recommend them.
+          </p>
+        </div>
+
+        <div class="card h-100 Review_cards">
+          <img src="../assets/LifeImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/Rithik.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Rithik Khaladkar</h5>
+              <p class="card-text">Teacher</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I'm really pleased with how Policy Planner helped me get a Unit
+            Linked Plan (ULIP). They made everything easy and explained
+            everything clearly, making sure the ULIP was just right for me.
+            Their advice was always there when I needed it, which gave me
+            confidence in my decision. I highly recommend their service.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6 mb-4" *ngIf="isMobile ? currentSlide == 2 : true">
+        <div class="card h-100 Review_cards"  #myDisThird>
+          <img src="../assets/ClaimImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/Akshay.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Akshay Kanthale</h5>
+              <p class="card-text">Subcontractor</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I'm happy with how Policy Planner's handled our workmen's
+            compensation insurance. They made everything clear and made sure
+            we had the right coverage for our team. Their support during a
+            claim was reassuring. Thanks to Policy Planner, we definitely
+            recommend it.
+          </p>
+        </div>
+
+        <div class="card h-100 Review_cards">
+          <img src="../assets/SmeImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/Pranal.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Pranal Thakare</h5>
+              <p class="card-text">Property Manager</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I'm really happy with Policy Planner for our property insurance.
+            They were professional and made everything straightforward. They
+            listened to us, explained clearly, and were supportive when we had
+            to make a claim. I highly recommend them for their helpful
+            service.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6 mb-4" *ngIf="isMobile ? currentSlide == 3 : true">
+        <div class="card h-100 Review_cards">
+          <img src="../assets/LifeImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/Shubhangi.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Shubhangi Bidwe</h5>
+              <p class="card-text">Homeowner</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I am extremely impressed and grateful for the outstanding service
+            provided by Policy I recently used Policy Planner's cashless
+            claims support, and I was really impressed. They were responsive
+            and guided me through everything so professionally. They handled
+            everything with the hospital directly, which made things much
+            easier for me and I could focus on recovering without worrying
+            about money.
+          </p>
+        </div>
+
+        <div class="card h-100 Review_cards">
+          <img src="../assets/MarineImage.svg" alt="Profile Image" class="Review_img" />
+          <div class="datacontainer">
+            <img src="../assets/ganga.svg" alt="Profile Image" class="card-img-top rounded-circle mt-3" width="100"
+              height="100" />
+            <div class="cards-titles">
+              <h5 class="card-title">Ganga Gehlot</h5>
+              <p class="card-text">Export Manager</p>
+            </div>
+          </div>
+          <p class="card-text">
+            I recently worked with Policy Planner for marine insurance, and
+            I'm very satisfied. They were professional and dedicated
+            throughout, making the process easy. They understood my needs,
+            offered overall coverage at a good rate, and were always available
+            to answer my questions. I highly recommend Policy Planner.
+          </p>
+        </div>
+      </div>
+
+
+      <button class="next-btn" [style.top.px]="divHeight" (click)="nextSlide()">
+        <img class="nextButton-Image" src="../assets/Images/nextButton.svg" alt="Next">
+      </button>
+      
+    </div>
+  </div>
+</body>
+</html>
+

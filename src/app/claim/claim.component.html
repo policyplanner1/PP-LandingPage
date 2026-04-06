@@ -1,0 +1,96 @@
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+    <div class="announcement-slider" [style.transform]="'translateX(-' + currentSlide * 100 + '%)'">
+      <p *ngFor="let text of sliderTexts">{{ text }}</p>
+    </div>
+  </div>
+  
+  <!-- Header Section -->
+  <header class="header container-fluid">
+    <div class="row align-items-center py-2">
+  
+      <!-- Left Side Support Info -->
+      <div class="col-md-8">
+        <div class="support-info text-start text-white small d-flex flex-wrap align-items-center gap-3">
+      
+          <!-- Email -->
+          <div class="d-flex align-items-center">
+            <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Email" width="20" height="20" class="me-2">
+            <p class="mb-0">support@example.com</p>
+          </div>
+      
+          <!-- WhatsApp -->
+          <div class="d-flex align-items-center">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" width="20" height="20" class="me-2">
+            <p class="mb-0">+91 9876543210</p>
+          </div>
+      
+          <!-- Call -->
+          <div class="d-flex align-items-center">
+            <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Call" width="20" height="20" class="me-2">
+            <p class="mb-0">+91 9123456789</p>
+          </div>
+      
+        </div>
+      </div>
+      
+  
+  
+      <!-- Right Side Search Bar -->
+      <div class=" col-md-4 text-end">
+        <div class="search-bar d-flex justify-content-end">
+          <input class="form-control me-2" type="text" placeholder="Search products...">
+        </div>
+      </div>
+  
+    </div>
+  </header>
+  
+  <!-- Menu Bar -->
+  <nav class="menu-bar d-flex justify-content-around bg-light-green ">
+        <div class="logo">
+          <img src="https://bizzplanners.com/assets/logo/comp_logo.svg" alt="Logo" class="img-fluid">
+        </div>
+
+        <ul class="d-flex justify-content-center align-items-center flex-wrap gap-3">
+
+            <li><a routerLink="/home">Home</a></li>
+        
+            <!-- Services Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false">
+                Services
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" routerLink="/health-claim-support">Health Claim Support</a></li>
+                <li><a class="dropdown-item" routerLink="/life-claim-support">Life Claim Support</a></li>
+                <li><a class="dropdown-item" routerLink="/motor-claim-support">Motor Claim Support</a></li>
+                <li><a class="dropdown-item" routerLink="/claim-rejection-assistance">Claim Rejection Assistance</a></li>
+              </ul>
+            </li>
+        
+            <li><a routerLink="/about-us">About Us</a></li>
+        
+            <!-- Insights Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false">
+                Insights
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" routerLink="/latest-articles">Latest Articles</a></li>
+                <li><a class="dropdown-item" routerLink="/case-studies">Case Studies</a></li>
+              </ul>
+            </li>
+        
+            <li><a routerLink="/blogs">Blogs</a></li>
+            <li><a routerLink="/career">Career</a></li>
+            <li><a routerLink="/faqs">FAQs</a></li>
+            <li><a routerLink="/partnership">Partnership</a></li>
+        
+          </ul>
+          <div class="d-flex gap-3">
+            <button class="btn btn-primary complaint" type=""> Register Complaint</button>
+            <button class="btn btn-success login">Login</button>
+          </div>
+  </nav>
+  

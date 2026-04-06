@@ -1,0 +1,406 @@
+
+<div class="ourPartnersHeading">Our <span>Partners</span></div>
+<ul class="nav justify-content-center">
+  <li class="nav-item">
+    <a
+      class="nav-link tab1"
+
+      (click)="switchTab('life')"
+      >Life</a
+    >
+    <div class="bottom_bar" *ngIf="containt === 'life'"></div>
+  </li>
+  <li class="nav-item">
+    <a
+      class="nav-link tab2"
+      (click)="switchTab('nonLife')"
+      >Non-Life</a
+    >
+    <div class="bottom_bar" *ngIf="containt === 'nonLife'"></div>
+
+  </li>
+</ul>
+
+<div class="tab-pane" *ngIf="containt === 'life'">
+  <div class="container-fluid image_container">
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimg1.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimgchanges2.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimgchanges3.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimgchanges4.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimg5.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/maxLife.png"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimg7.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimg8.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimg9.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/Images/cardimgchanges5.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../../assets/logos/digit.png"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../../assets/logos/HDFC_life_logo.webp"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../../assets/logos/kotakLife.jpg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <!-- <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../../assets/logos/icici-lombard-logo.png"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div> -->
+    <!-- <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../../assets/logos/ericson-logo.png"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div> -->
+    <!-- <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../../assets/logos/United-Healthcare-Logo.png"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div> -->
+
+  </div>
+</div>
+<div class="tab-pane" *ngIf="containt === 'nonLife'">
+  <div class="container-fluid image_container">
+
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg1.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg2.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/cardimgchanges3.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/digit.jpeg"
+          class="card-img-top nonlifimg4"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg5.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg6.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg7.jpg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg8.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg9.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg10.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg11.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg12.jpg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg13.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg14.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg15.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg16.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg17.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg18.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+    <div class="col-mdttt11">
+      <div class="card card_container">
+        <img
+          src="../assets/tab2cardimg19.svg"
+          class="card-img-top"
+          alt="Card Image"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container-fluid section_container" style="background-image: url('../assets/innertextImg.svg')">
+  <div class="row rowInside">
+    <p class="section2-heading">
+      What makes Policy Planner a favourite among people?
+    </p>
+    <div class="col-md-4 col-6">
+      <div class="strongPoints">
+        <!-- <h3 class="Containt_section2 DataNumber">{{ first_number }}+</h3> -->
+        <img class="Containt_section2" src="./assets/smooth insurance experience.svg" alt="no">
+        <p class="Containt_section2 ">Smooth Insurance Experience</p>
+      </div>
+      <div class="strongPoints">
+        <img src= "./assets/desktop.svg" alt="no">
+        <p class="Containt_section2">24/7 Support</p>
+      </div>
+    </div>
+    <div class="col-md-4 col-6">
+      <div class="strongPoints">
+        <img class="Containt_section2" src= "./assets/writing.svg" alt="no">
+        <p class="Containt_section2">Easy Claim Assistance</p>
+      </div>
+      <div class="strongPoints">
+        <img class="Containt_section2 DataNumber" src= "./assets/customYou.svg" alt="no">
+        <p class="Containt_section2 ">Custom Plans For You</p>
+      </div>
+    </div>
+    <div class="col-md-4 col-12">
+      <div class="row">
+        <div class="col-md-12 col-6 strongPoints">
+          <img class="Containt_section2 DataNumber" src= "./assets/ExpertImage.svg" alt="no">
+          <p class="Containt_section2 ">Expert Guidance</p>
+        </div>
+        <div class="col-md-12 col-6 strongPoints">
+          <img class="Containt_section2 DataNumber" src= "./assets/twohands.svg" alt="no">
+          <p class="Containt_section2 ">Complete Protection</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+

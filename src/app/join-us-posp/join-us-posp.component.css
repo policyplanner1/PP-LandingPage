@@ -1,0 +1,337 @@
+.container-fluid {
+  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+}
+
+.main {
+  background-color: #f9f1ed;
+  background-repeat: no-repeat;
+  margin: auto;
+  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+}
+
+.clapimg {
+  /* width: 100%; */
+  position: relative;
+  z-index: 1;
+  margin-left: -10rem;
+  height: 26rem;
+  margin-top: 4em;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 2px;
+  margin: 1rem;
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.card-5 {
+  box-shadow: 0 19px 38px rgba(0, 0, 0, 0.30), 0 15px 12px rgba(0, 0, 0, 0.22);
+}
+
+.subcard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 4rem;
+}
+
+p {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+b {
+  color: #f37435;
+  font-weight: bold;
+}
+
+.dotimg {
+  position: absolute;
+  right: 0;
+}
+
+/* btn */
+.btn {
+  background-color: #006d8d;
+  color: #f9f1ed;
+  border-radius: 10px;
+  box-shadow: 0px 10px 20px 1px #006D8D40;
+  margin-bottom: 3rem;
+
+}
+
+.cardM {
+  width: 32em;
+}
+
+.mainrow {
+  justify-content: center;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  /* Center items horizontally */
+  justify-content: center;
+  /* Center items vertically */
+  margin-top: 2em;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.cards img {
+  width: 50px;
+  /* Adjust this value as needed */
+  height: auto;
+  margin-bottom: 1em;
+  /* Space between image and text */
+}
+
+#pcard {
+  font-size: 14px;
+  width: calc(100% - 59%);
+  /* text-align: center;  */
+  
+}
+
+.last {
+  border: 1px solid #F37435;
+  border-radius: 23px;
+  background-color: #FDDCC9;
+  padding: 1rem;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.para {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#lastp{
+  display: flex;
+  text-align: center;
+  font-weight: 800;
+  font-size: 18px;
+  color: #F37435;
+}
+
+.white {
+  border: 1px solid #F37435;
+  background-color: white;
+  border-radius: 24px;
+  width: 80%;
+  margin-top: 2rem;
+  height: 5em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+}
+
+.white>h5 {
+  /* font-size: 16px; */
+  font-weight: 400;
+}
+
+.white>h5>img {
+  width: 25px;
+}
+
+.plant_container_img {
+  position: relative;
+}
+
+.plantImage {
+  position: absolute;
+  top: -7rem;
+  right: -10rem;
+}
+
+.groupImage {
+  width: 80%;
+  margin: auto;
+}
+
+.topdotImage {
+  float: right;
+}
+
+.bottomDot {
+  width: 3rem;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+
+  .clapimg {
+    position: relative;
+    z-index: 1;
+    margin-left: -4rem;
+    height: 10rem;
+    margin-top: -9em;
+  }
+
+  .white {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .white>h5 {
+    font-size: 16px;
+    font-weight: 400;
+  }
+  .lineBreak {}
+
+  .img_container {
+    text-align: center !important;
+  }
+
+  .groupImage {
+    width: 100%;
+  }
+
+  .cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    padding: 0;
+    margin-top: 0;
+  }
+
+  .white {
+    width: 100%;
+  }
+
+  p {
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .needAssurance {
+    color: #000000;
+    padding: 1rem;
+    padding-top: 0;
+    font-size: 14px;
+  }
+
+  .Crow {
+    margin-top: 2rem;
+  }
+
+  .plantImage {
+    right: 0;
+    margin-bottom: -16rem;
+    position: relative;
+    height: 10rem;
+    margin-right: -5rem;
+    width:7rem;
+  }
+
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.popup.show {
+  display: block;
+}
+
+/* Modal Content (image) */
+.popup-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+}
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation - Zoom in the Modal */
+.popup-content {
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+
+
+
+.cards {
+  position: relative;
+  cursor: pointer;
+}
+
+.popup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+}
+
+.popup-image {
+  max-width: 80%;
+  max-height: 80%;
+}

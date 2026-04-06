@@ -1,0 +1,17 @@
+<div class="scard-container">
+  <div class="scard">
+    <h2> Frequently <span style="color: #006D8D">Asked </span> <span style="color: #F37435"> Questions</span> </h2>
+    <p>Ask us anything, we would definitely answer!</p>
+  </div>
+
+  <div class="scard1">
+    <div class="question-row" *ngFor="let question of questions" style="border-bottom: 1px solid #ccc">
+      <p (click)="toggleAnswer(question)" class="question text-left">
+        {{ question.question }}
+        <span [innerHTML]="question.expanded ? '<img src=\'../NEW_2.O/assets/add-circle.png\' alt=\'minus\' />' : '<img src=\'../NEW_2.O/assets/add-circle.png\' alt=\'plus\' />'" style="color: orange"></span>
+      </p>
+      
+      <div class="answer text-left" style="margin-top: 20px;margin-bottom: 20px;" *ngIf="question.expanded">{{ question.answer }}</div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,100 @@
+.login-wrapper {
+  height: 100vh;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  /* border: 1px solid #007bff; */
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.login-img {
+  width: 120px;
+  height: auto;
+}
+
+.btn-eye {
+  background: none;
+  border: none;
+  position: absolute;
+  right: 10px;
+  top: 38px;
+  padding: 0;
+}
+
+@media (max-width: 576px) {
+  .login-box {
+    padding: 20px;
+  }
+
+  .login-img {
+    width: 90px;
+  }
+}
+.custom-back-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 36px;
+  height: 36px;
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1055;
+  transition: background 0.3s;
+}
+
+.custom-back-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.arrow-left {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid #000;
+  border-left: 2px solid #000;
+  transform: rotate(-45deg);
+  margin-left: 2px;
+}
+.otp-container {
+  position: relative;
+  width: 220px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.otp-box {
+  width: 45px;
+  height: 50px;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  z-index: 1;
+}
+
+.real-otp-input {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  letter-spacing: 20px; /* simulate spacing */
+  font-size: 24px;
+  caret-color: black;
+  z-index: 2;
+}
